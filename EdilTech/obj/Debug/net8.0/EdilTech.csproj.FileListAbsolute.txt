@@ -1,0 +1,14 @@
+C:\Users\cardarelli.23173\source\repos\EdilTech\bin\Debug\net8.0\EdilTech.exe
+C:\Users\cardarelli.23173\source\repos\EdilTech\bin\Debug\net8.0\EdilTech.deps.json
+C:\Users\cardarelli.23173\source\repos\EdilTech\bin\Debug\net8.0\EdilTech.runtimeconfig.json
+C:\Users\cardarelli.23173\source\repos\EdilTech\bin\Debug\net8.0\EdilTech.dll
+C:\Users\cardarelli.23173\source\repos\EdilTech\bin\Debug\net8.0\EdilTech.pdb
+C:\Users\cardarelli.23173\source\repos\EdilTech\obj\Debug\net8.0\EdilTech.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cardarelli.23173\source\repos\EdilTech\obj\Debug\net8.0\EdilTech.AssemblyInfoInputs.cache
+C:\Users\cardarelli.23173\source\repos\EdilTech\obj\Debug\net8.0\EdilTech.AssemblyInfo.cs
+C:\Users\cardarelli.23173\source\repos\EdilTech\obj\Debug\net8.0\EdilTech.csproj.CoreCompileInputs.cache
+C:\Users\cardarelli.23173\source\repos\EdilTech\obj\Debug\net8.0\EdilTech.dll
+C:\Users\cardarelli.23173\source\repos\EdilTech\obj\Debug\net8.0\refint\EdilTech.dll
+C:\Users\cardarelli.23173\source\repos\EdilTech\obj\Debug\net8.0\EdilTech.pdb
+C:\Users\cardarelli.23173\source\repos\EdilTech\obj\Debug\net8.0\EdilTech.genruntimeconfig.cache
+C:\Users\cardarelli.23173\source\repos\EdilTech\obj\Debug\net8.0\ref\EdilTech.dll
